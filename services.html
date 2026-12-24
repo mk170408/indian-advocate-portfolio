@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional legal services including consultation, court representation, documentation, agreement drafting, property documentation, legal notice drafting, case preparation, legal opinion, contract review, and dispute resolution." />
+  <title>Legal Services | Chambers of [Advocate Name]</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-utility-bar py-2 d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-4">
+        <span><i class="bi bi-geo-alt text-gold me-1" aria-hidden="true"></i> <span data-config="courtJurisdictionPlaceholder">[District Courts / High Court / Tribunals — Edit Here]</span></span>
+        <span><i class="bi bi-clock text-gold me-1" aria-hidden="true"></i> <span data-config="officeHours">Mon – Sat: 10:00 AM – 6:30 PM (By Prior Appointment)</span></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <a data-config-href="emailHref" href="mailto:advocate@example.com"><i class="bi bi-envelope text-gold me-1" aria-hidden="true"></i> <span data-config="emailDisplay">advocate@example.com</span></a>
+        <a data-config-href="phoneHref" href="tel:+91XXXXXXXXXX"><i class="bi bi-telephone text-gold me-1" aria-hidden="true"></i> <span data-config="phoneDisplay">+91 XXXXX XXXXX</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/logo-emblem.svg" alt="Law Chambers Emblem" width="42" height="42" />
+          <span class="brand-text-wrap">
+            <span class="brand-title" data-config="brandName">[Advocate Name]</span>
+            <span class="brand-subtitle" data-config="brandSubtitle">Advocate &amp; Legal Counsel</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Advocate</a></li>
+            <li class="nav-item"><a class="nav-link" href="practice-areas.html">Practice Areas</a></li>
+            <li class="nav-item"><a class="nav-link active" href="services.html">Legal Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="insights.html">Insights</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="ms-lg-3 mt-3 mt-lg-0">
+            <a href="contact.html" class="btn btn-gold btn-sm w-100 w-lg-auto">
+              <i class="bi bi-calendar2-check" aria-hidden="true"></i> Book Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/legal-drafting.jpg');">
+      <div class="container">
+        <div class="breadcrumb-legal">
+          <a href="index.html">Home</a> <span class="mx-2">/</span> <span>Legal Services</span>
+        </div>
+        <h1>Legal Services</h1>
+        <p>Focused legal support covering consultation, courtroom representation, legal notices, contract vetting, and documentation.</p>
+      </div>
+    </section>
+
+    <!-- Services Grid (All 10 Required Services) -->
+    <section class="section-padding bg-ivory">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 680px;">
+          <span class="section-eyebrow justify-content-center">What We Offer</span>
+          <h2 class="section-title">Structured Professional Services</h2>
+          <div class="gold-rule gold-rule-center"></div>
+          <p class="mb-0">
+            Each service listed below can be tailored or edited to match the actual scope of the advocate's chambers.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-chat-left-dots" aria-hidden="true"></i></div>
+              <h3>Legal Consultation</h3>
+              <p>Scheduled in-person, telephonic, or online sessions to understand facts, assess available remedies, and discuss practical legal next steps.</p>
+              <a href="contact.html?service=Legal%20Consultation" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 2 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-bank" aria-hidden="true"></i></div>
+              <h3>Court Representation</h3>
+              <p>Prepared advocacy and appearances before competent civil courts, criminal courts, family courts, tribunals, and appellate forums as applicable.</p>
+              <a href="contact.html?service=Court%20Representation" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 3 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-folder-check" aria-hidden="true"></i></div>
+              <h3>Legal Documentation</h3>
+              <p>Drafting affidavits, declarations, indemnities, powers of attorney, wills, undertakings, and formal applications with procedural precision.</p>
+              <a href="contact.html?service=Legal%20Documentation" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 4 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-file-earmark-ruled" aria-hidden="true"></i></div>
+              <h3>Agreement Drafting &amp; Review</h3>
+              <p>Preparation and careful vetting of commercial, lease, partnership, employment, service, and settlement agreements before execution.</p>
+              <a href="contact.html?service=Agreement%20Drafting%20and%20Review" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 5 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-house-door" aria-hidden="true"></i></div>
+              <h3>Property Documentation</h3>
+              <p>Assistance with title flow review, sale deeds, gift deeds, partition instruments, leave and license agreements, and MoUs.</p>
+              <a href="contact.html?service=Property%20Documentation" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 6 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-envelope-paper" aria-hidden="true"></i></div>
+              <h3>Legal Notice Drafting</h3>
+              <p>Formal legal notices and structured replies covering contractual breaches, recovery claims, statutory demands, and tenancy issues.</p>
+              <a href="contact.html?service=Legal%20Notice%20Drafting" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 7 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-clipboard2-data" aria-hidden="true"></i></div>
+              <h3>Case Preparation</h3>
+              <p>Chronology compilation, document indexing, evidentiary review, plaint/written-statement drafting, and pre-hearing briefing support.</p>
+              <a href="contact.html?service=Case%20Preparation" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 8 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-journal-bookmark" aria-hidden="true"></i></div>
+              <h3>Legal Opinion</h3>
+              <p>Written legal opinions analysing specific facts, statutory obligations, contractual clauses, or risks associated with proposed actions.</p>
+              <a href="contact.html?service=Legal%20Opinion" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 9 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-pen" aria-hidden="true"></i></div>
+              <h3>Contract Review</h3>
+              <p>Line-by-line clause evaluation focusing on liability limits, payment milestones, indemnity, termination, and dispute-resolution terms.</p>
+              <a href="contact.html?service=Contract%20Review" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- 10 -->
+          <div class="col-12 col-md-6 col-xl-4 reveal">
+            <article class="legal-card">
+              <div class="legal-icon-box"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+              <h3>Dispute Resolution</h3>
+              <p>Support for amicable settlement discussions, mediation preparation, conciliation, and arbitration-related representation where appropriate.</p>
+              <a href="contact.html?service=Dispute%20Resolution" class="btn btn-outline-navy btn-sm mt-auto align-self-start">
+                Contact Advocate <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- Feature Editorial Card spanning remaining space on XL -->
+          <div class="col-12 col-xl-8 reveal">
+            <div class="h-100 rounded overflow-hidden border bg-navy text-white d-flex flex-column flex-md-row shadow-sm">
+              <div class="flex-shrink-0" style="flex-basis: 44%;">
+                <img src="assets/images/legal-library.jpg" alt="Advocate chamber desk with leather-bound law books and gavel" class="w-100 h-100" style="object-fit: cover; min-height: 220px;" loading="lazy" />
+              </div>
+              <div class="p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <span class="section-eyebrow section-eyebrow-light">Engagement Process</span>
+                <h3 class="h4 text-white mb-2">Clear, Step-by-Step Workflow</h3>
+                <p class="small mb-3" style="color: rgba(255,255,255,0.8);">
+                  Every engagement follows a transparent path: preliminary enquiry, document checklist review, consultation, scope discussion, and written confirmation prior to formal representation.
+                </p>
+                <div>
+                  <a href="contact.html" class="btn btn-gold btn-sm">
+                    <i class="bi bi-calendar2-check" aria-hidden="true"></i> Request Appointment
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Consultation Works -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 660px;">
+          <span class="section-eyebrow justify-content-center">Process Overview</span>
+          <h2 class="section-title">How We Engage on a New Matter</h2>
+          <div class="gold-rule gold-rule-center"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="stat-placeholder-card text-start">
+              <div class="credential-label mb-2">Step 01</div>
+              <h3 class="h5">Enquiry</h3>
+              <p class="small mb-0">Reach out by phone, email, or the consultation form with a brief summary of your requirement.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="stat-placeholder-card text-start">
+              <div class="credential-label mb-2">Step 02</div>
+              <h3 class="h5">Document Review</h3>
+              <p class="small mb-0">Bring or share relevant copies such as notices, contracts, orders, or payment records.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="stat-placeholder-card text-start">
+              <div class="credential-label mb-2">Step 03</div>
+              <h3 class="h5">Assessment</h3>
+              <p class="small mb-0">Discuss applicable legal options, statutory timelines, fees, and potential courses of action.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal">
+            <div class="stat-placeholder-card text-start">
+              <div class="credential-label mb-2">Step 04</div>
+              <h3 class="h5">Action Plan</h3>
+              <p class="small mb-0">Proceed with formal drafting, notice issuance, negotiation, or filing upon mutual agreement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-md-6 col-lg-4">
+          <a class="navbar-brand mb-3 d-inline-flex" href="index.html">
+            <img src="assets/icons/logo-emblem.svg" alt="Law Chambers Emblem" width="40" height="40" />
+            <span class="brand-text-wrap">
+              <span class="brand-title" data-config="brandName">[Advocate Name]</span>
+              <span class="brand-subtitle" data-config="brandSubtitle">Advocate &amp; Legal Counsel</span>
+            </span>
+          </a>
+          <p class="small mb-3" style="color: rgba(255,255,255,0.72);">
+            Committed to principled legal consultation, careful documentation, and dignified representation in accordance with Indian legal ethics and professional standards.
+          </p>
+          <a class="social-icon-link" data-config-href="advocateLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Advocate LinkedIn Profile">
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> About</a></li>
+            <li><a href="practice-areas.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Practice Areas</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Legal Services</a></li>
+            <li><a href="insights.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Insights</a></li>
+            <li><a href="faq.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> FAQ</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h3 class="footer-heading">Legal Services</h3>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html#criminal-law"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Criminal Law</a></li>
+            <li><a href="practice-areas.html#civil-litigation"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Civil Law</a></li>
+            <li><a href="practice-areas.html#family-matrimonial"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Family Law</a></li>
+            <li><a href="practice-areas.html#property-real-estate"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Property Law</a></li>
+            <li><a href="practice-areas.html#corporate-business"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Corporate Law</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <h3 class="footer-heading">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li><i class="bi bi-telephone" aria-hidden="true"></i><a data-config-href="phoneHref" href="tel:+91XXXXXXXXXX" data-config="phoneDisplay">+91 XXXXX XXXXX</a></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><a data-config-href="emailHref" href="mailto:advocate@example.com" data-config="emailDisplay">advocate@example.com</a></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span data-config="officeAddress">[Chamber / Office No., Building Name, Street, City, State – PIN Code]</span></li>
+            <li><i class="bi bi-linkedin" aria-hidden="true"></i><a data-config-href="advocateLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer-bar">
+        <strong>Legal Disclaimer:</strong> The content on this website is solely for general informational purposes and does not constitute legal advice or solicitation. Accessing this website or submitting an enquiry does not establish an advocate-client relationship. Legal outcomes depend strictly on individual facts and applicable law; no guarantee of outcome is made.
+        <a href="disclaimer.html" class="ms-1">Read full disclaimer</a>.
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> <span data-config="firmShortName">Chambers of [Advocate Name]</span>. All rights reserved.</div>
+        <div class="designer-credit" data-designer-credit>
+          Designed &amp; Developed By
+          <a href="https://www.linkedin.com/in/manushri-kale-653404357?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="Manushri Kale on LinkedIn (opens in a new tab)">
+            Manushri Kale <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

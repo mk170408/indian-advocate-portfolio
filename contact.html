@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Chambers of [Advocate Name] to request a legal consultation appointment. Includes validated enquiry form, chamber address, phone, email, WhatsApp, LinkedIn, and map placeholder." />
+  <title>Contact | Chambers of [Advocate Name]</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-utility-bar py-2 d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-4">
+        <span><i class="bi bi-geo-alt text-gold me-1" aria-hidden="true"></i> <span data-config="courtJurisdictionPlaceholder">[District Courts / High Court / Tribunals — Edit Here]</span></span>
+        <span><i class="bi bi-clock text-gold me-1" aria-hidden="true"></i> <span data-config="officeHours">Mon – Sat: 10:00 AM – 6:30 PM (By Prior Appointment)</span></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <a data-config-href="emailHref" href="mailto:advocate@example.com"><i class="bi bi-envelope text-gold me-1" aria-hidden="true"></i> <span data-config="emailDisplay">advocate@example.com</span></a>
+        <a data-config-href="phoneHref" href="tel:+91XXXXXXXXXX"><i class="bi bi-telephone text-gold me-1" aria-hidden="true"></i> <span data-config="phoneDisplay">+91 XXXXX XXXXX</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/logo-emblem.svg" alt="Law Chambers Emblem" width="42" height="42" />
+          <span class="brand-text-wrap">
+            <span class="brand-title" data-config="brandName">[Advocate Name]</span>
+            <span class="brand-subtitle" data-config="brandSubtitle">Advocate &amp; Legal Counsel</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Advocate</a></li>
+            <li class="nav-item"><a class="nav-link" href="practice-areas.html">Practice Areas</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Legal Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="insights.html">Insights</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="ms-lg-3 mt-3 mt-lg-0">
+            <a href="contact.html" class="btn btn-gold btn-sm w-100 w-lg-auto">
+              <i class="bi bi-calendar2-check" aria-hidden="true"></i> Book Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/legal-drafting.jpg');">
+      <div class="container">
+        <div class="breadcrumb-legal">
+          <a href="index.html">Home</a> <span class="mx-2">/</span> <span>Contact</span>
+        </div>
+        <h1>Contact &amp; Consultation Enquiry</h1>
+        <p>Reach out to schedule a consultation appointment during chamber hours. All contact placeholders can be updated centrally in <code>js/config.js</code>.</p>
+      </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-padding bg-ivory">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Contact Form Column -->
+          <div class="col-12 col-lg-7 reveal">
+            <div class="contact-panel">
+              <span class="section-eyebrow">Consultation Request</span>
+              <h2 class="h3 mb-2">Send an Enquiry</h2>
+              <p class="small mb-4">
+                Please provide general contact details and a concise overview of the matter. Avoid sharing sensitive confidential documents until an appointment is confirmed.
+              </p>
+
+              <form id="contactEnquiryForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Enter your full name" required minlength="2" />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="emailAddress" class="form-label">Email Address <span class="text-danger">*</span></label>
+                    <input type="email" class="form-control" id="emailAddress" name="emailAddress" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="phoneNumber" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                    <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" placeholder="+91 98XXXXXXXX" required />
+                    <div class="invalid-feedback">Please enter a valid 10-digit phone number (with optional +91).</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="preferredDate" class="form-label">Preferred Consultation Date</label>
+                    <input type="date" class="form-control" id="preferredDate" name="preferredDate" />
+                    <div class="form-text small">Optional — subject to chamber availability.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="legalService" class="form-label">Legal Service / Practice Area <span class="text-danger">*</span></label>
+                    <select class="form-select" id="legalService" name="legalService" required>
+                      <option value="" selected disabled>Select a legal service...</option>
+                      <option value="Legal Consultation">Legal Consultation</option>
+                      <option value="Criminal Law">Criminal Law</option>
+                      <option value="Civil Litigation">Civil Litigation</option>
+                      <option value="Family and Matrimonial Law">Family and Matrimonial Law</option>
+                      <option value="Property and Real Estate Law">Property and Real Estate Law</option>
+                      <option value="Corporate and Business Law">Corporate and Business Law</option>
+                      <option value="Consumer Protection Law">Consumer Protection Law</option>
+                      <option value="Labour and Employment Law">Labour and Employment Law</option>
+                      <option value="Documentation and Legal Drafting">Documentation and Legal Drafting</option>
+                      <option value="Banking and Financial Disputes">Banking and Financial Disputes</option>
+                      <option value="Constitutional and Administrative Law">Constitutional and Administrative Law</option>
+                      <option value="Cheque Bounce Cases">Cheque Bounce Cases</option>
+                      <option value="Court Representation">Court Representation</option>
+                      <option value="Legal Documentation">Legal Documentation</option>
+                      <option value="Agreement Drafting and Review">Agreement Drafting and Review</option>
+                      <option value="Property Documentation">Property Documentation</option>
+                      <option value="Legal Notice Drafting">Legal Notice Drafting</option>
+                      <option value="Case Preparation">Case Preparation</option>
+                      <option value="Legal Opinion">Legal Opinion</option>
+                      <option value="Contract Review">Contract Review</option>
+                      <option value="Dispute Resolution">Dispute Resolution</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a relevant legal service or practice area.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="caseDescription" class="form-label">Brief Case / Enquiry Description <span class="text-danger">*</span></label>
+                    <textarea class="form-control" id="caseDescription" name="caseDescription" rows="5" placeholder="Briefly describe the nature of your enquiry (please omit confidential passwords, account numbers, or sensitive originals)..." required minlength="15"></textarea>
+                    <div class="invalid-feedback">Please enter a brief description (at least 15 characters).</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="disclaimerConsent" required />
+                      <label class="form-check-label small text-muted" for="disclaimerConsent">
+                        I acknowledge that submitting this enquiry is for general scheduling only and does not create an advocate-client relationship. <a href="disclaimer.html" class="text-gold-dark">Read disclaimer</a>.
+                      </label>
+                      <div class="invalid-feedback">Please acknowledge the disclaimer before submitting.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 pt-2">
+                    <button type="submit" id="submitEnquiryBtn" class="btn btn-gold w-100 w-sm-auto px-4">
+                      <i class="bi bi-send me-2" aria-hidden="true"></i> Submit Enquiry
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Dynamic Validation / EmailJS Integration Alert -->
+                <div id="formStatusAlert" class="d-none" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Chamber Contact Info Column -->
+          <div class="col-12 col-lg-5 reveal">
+            <div class="contact-panel mb-4">
+              <span class="section-eyebrow">Office Details</span>
+              <h2 class="h4 mb-3">Chamber Information</h2>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></div>
+                <div>
+                  <span class="credential-label d-block">Office Address (Placeholder)</span>
+                  <span class="small text-navy fw-medium" data-config="officeAddress">[Chamber / Office No., Building Name, Street, City, State – PIN Code]</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-telephone" aria-hidden="true"></i></div>
+                <div>
+                  <span class="credential-label d-block">Phone (Placeholder)</span>
+                  <a data-config-href="phoneHref" href="tel:+91XXXXXXXXXX" class="small text-navy fw-medium text-decoration-none" data-config="phoneDisplay">+91 XXXXX XXXXX</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <span class="credential-label d-block">Email (Placeholder)</span>
+                  <a data-config-href="emailHref" href="mailto:advocate@example.com" class="small text-navy fw-medium text-decoration-none" data-config="emailDisplay">advocate@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-clock" aria-hidden="true"></i></div>
+                <div>
+                  <span class="credential-label d-block">Consultation Hours</span>
+                  <span class="small text-navy fw-medium" data-config="officeHours">Mon – Sat: 10:00 AM – 6:30 PM (By Prior Appointment)</span>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2 mt-4" id="whatsapp-note">
+                <a href="#" data-whatsapp-link class="btn btn-navy w-100">
+                  <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> WhatsApp Consultation Enquiry
+                </a>
+                <a data-config-href="advocateLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy w-100">
+                  <i class="bi bi-linkedin me-2" aria-hidden="true"></i> Connect on LinkedIn
+                </a>
+              </div>
+              <p class="small text-muted mt-3 mb-0">
+                <i class="bi bi-info-circle me-1" aria-hidden="true"></i>
+                Update phone, email, WhatsApp number, LinkedIn URL, and EmailJS keys inside <code>js/config.js</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Placeholder -->
+        <div class="mt-5 reveal">
+          <div class="contact-panel p-3 p-md-4">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center mb-3 gap-2">
+              <div>
+                <span class="section-eyebrow mb-1">Location</span>
+                <h2 class="h4 mb-0">Office Map (Embed Placeholder)</h2>
+              </div>
+              <span class="small text-muted">Configure <code>googleMapsEmbedUrl</code> in <code>js/config.js</code></span>
+            </div>
+            <div id="mapEmbedContainer">
+              <div class="map-placeholder-box">
+                <i class="bi bi-map fs-1 text-gold-dark mb-2" aria-hidden="true"></i>
+                <h3 class="h5 mb-2">Google Maps Embed Placeholder</h3>
+                <p class="small text-muted mb-3" style="max-width: 520px;">
+                  Paste your chamber's Google Maps iframe embed URL into <code>googleMapsEmbedUrl</code> inside <code>js/config.js</code> to display an interactive map here automatically.
+                </p>
+                <code class="small bg-white border rounded px-3 py-1">googleMapsEmbedUrl: "https://www.google.com/maps/embed?..."</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-md-6 col-lg-4">
+          <a class="navbar-brand mb-3 d-inline-flex" href="index.html">
+            <img src="assets/icons/logo-emblem.svg" alt="Law Chambers Emblem" width="40" height="40" />
+            <span class="brand-text-wrap">
+              <span class="brand-title" data-config="brandName">[Advocate Name]</span>
+              <span class="brand-subtitle" data-config="brandSubtitle">Advocate &amp; Legal Counsel</span>
+            </span>
+          </a>
+          <p class="small mb-3" style="color: rgba(255,255,255,0.72);">
+            Committed to principled legal consultation, careful documentation, and dignified representation in accordance with Indian legal ethics and professional standards.
+          </p>
+          <a class="social-icon-link" data-config-href="advocateLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Advocate LinkedIn Profile">
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> About</a></li>
+            <li><a href="practice-areas.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Practice Areas</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Legal Services</a></li>
+            <li><a href="insights.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Insights</a></li>
+            <li><a href="faq.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> FAQ</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h3 class="footer-heading">Legal Services</h3>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html#criminal-law"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Criminal Law</a></li>
+            <li><a href="practice-areas.html#civil-litigation"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Civil Law</a></li>
+            <li><a href="practice-areas.html#family-matrimonial"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Family Law</a></li>
+            <li><a href="practice-areas.html#property-real-estate"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Property Law</a></li>
+            <li><a href="practice-areas.html#corporate-business"><i class="bi bi-chevron-right small" aria-hidden="true"></i> Corporate Law</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <h3 class="footer-heading">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li><i class="bi bi-telephone" aria-hidden="true"></i><a data-config-href="phoneHref" href="tel:+91XXXXXXXXXX" data-config="phoneDisplay">+91 XXXXX XXXXX</a></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><a data-config-href="emailHref" href="mailto:advocate@example.com" data-config="emailDisplay">advocate@example.com</a></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span data-config="officeAddress">[Chamber / Office No., Building Name, Street, City, State – PIN Code]</span></li>
+            <li><i class="bi bi-linkedin" aria-hidden="true"></i><a data-config-href="advocateLinkedIn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer-bar">
+        <strong>Legal Disclaimer:</strong> The content on this website is solely for general informational purposes and does not constitute legal advice or solicitation. Accessing this website or submitting an enquiry does not establish an advocate-client relationship. Legal outcomes depend strictly on individual facts and applicable law; no guarantee of outcome is made.
+        <a href="disclaimer.html" class="ms-1">Read full disclaimer</a>.
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> <span data-config="firmShortName">Chambers of [Advocate Name]</span>. All rights reserved.</div>
+        <div class="designer-credit" data-designer-credit>
+          Designed &amp; Developed By
+          <a href="https://www.linkedin.com/in/manushri-kale-653404357?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="Manushri Kale on LinkedIn (opens in a new tab)">
+            Manushri Kale <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Optional EmailJS SDK: uncomment below after configuring js/config.js -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> -->
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
